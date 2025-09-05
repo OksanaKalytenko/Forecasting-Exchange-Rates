@@ -1,0 +1,10 @@
+spyder-kernels==3.0.3
+matplotlib==3.10.1
+numpy==2.2.4
+optuna==4.3.0
+pandas==2.2.3
+scikit-learn==1.6.1
+statsmodels==0.14.4
+torch==2.7.1
+tqdm==4.67.1
+xgboost==3.0.2
