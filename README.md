@@ -53,3 +53,24 @@ The workflow is designed around rolling window forecasts, model tuning, and perf
 - **`data_processing_2.py`**  
   Combines prepared files into datasets for global and country-level analysis.  
   - Calculates log returns of exchange rates.
+ 
+## Requirements
+
+- Python 3.10.4
+
+### Python Packages
+- matplotlib==3.10.1
+- numpy==2.2.4
+- pandas==2.2.3
+- optuna==4.3.0
+- scikit-learn==1.6.1
+- statsmodels==0.14.4
+- torch==2.7.1
+- tqdm==4.67.1
+- xgboost==3.0.2
+
+You can install all dependencies with:
+
+```bash
+pip install -r requirements.txt
+```
